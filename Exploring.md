@@ -1,0 +1,2 @@
+### Description
+Spying but agents and food resources come in different colors. Agents of a specific color benefit either more or only from the resources of the same color. Since only partial information is available to each agent, they might want to exchange information with other agents to find the desired color of a resource. The communication can be implemented through N_agents binary actions, the i-th action revealing all available information to the i-th agent.
