@@ -1,0 +1,2 @@
+### Description
+Deathmatch but agents are split into two teams. Within one team the rewards are common. Agents receive positive rewards for damaging or destroying agents from the other team and negative rewards for dying.
