@@ -1,0 +1,1 @@
+Similar to Team Deathmatch but the first team (Predators) is smaller while the second team (Prey) cannot attack and does not benefit from the Predators dying. An option is to give Prey the opportunity to build (to trap Predators).
