@@ -1,0 +1,2 @@
+### Description
+Two agents of same / different classes coordinate in a fight with the Raid Boss. Dense reward can be given for damaging the boss. Sparse reward is given for defeating the boss. Resources are turned off.
