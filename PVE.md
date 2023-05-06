@@ -1,0 +1,1 @@
+Same as gathering but with pestering mobs with a constant spawn rate that attack agents and that have to be killed timely.
