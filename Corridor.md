@@ -1,0 +1,2 @@
+### Description
+A narrow corridor with two agents, food on one end and water on another end. Agents are required to repeatedly gather one resource each and share resources in the center of the corridor.  In the N-agent variant, the corridor is longer and not as narrow, and multiple agents (like 4-8) are required to participate in the exchange in a chain-like structure.
