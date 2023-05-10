@@ -29,3 +29,5 @@ An additional complication for reinforcement learning algorithms in our environm
 * [Raid](https://github.com/jbr-ai-labs/marlben/wiki/Raid)
 * [Siege](https://github.com/jbr-ai-labs/marlben/wiki/Siege)
 * [Spying](https://github.com/jbr-ai-labs/marlben/wiki/Spying)
+
+## Configuring an environment
