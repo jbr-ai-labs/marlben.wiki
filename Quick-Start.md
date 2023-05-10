@@ -26,10 +26,71 @@
 
 # Launching an environment
 ## Common information
+All environments are compatible with OpenAI Gym interface. Hence, you may create an environment instance using `gym.make()` method. This is a simple method to get started with MARLBEN, as it is not require you to specify any additional parameters for the environment.
+
+
+A simple example:
+```
+import gym
+import marlben
+
+env = gym.make("MARLBEN-BossFight")
+```
+
+Alternatively, you may create an environment instance by directly calling a constructor method of corresponding class. This way, you will be able to create an environment with a customized configuration. Use this method if you want to simplify a task or make it harder to solve.
+
+A simple example:
+```
+from marlben.envs import BossFight, BossFightConfig
+
+env = BossFight(BossFightConfig())
+```
+
+For the full list of available environments, their descriptions and additional configuration suggestions please, reffer to the [list of environments](https://github.com/jbr-ai-labs/marlben/wiki/MARLBEN-Environments#list-of-environments) page.
 
 ## Environment API
+A basic API of all environments implements an OpenAI Gym environment API:
 
-## Observation and action description
+* `Env.reset()` - resets an environment to the initial state. Returns a dictionary, which maps an agent ID to it's observation, а reward and a done flag for each agent.
+* `Env.step(action)` - as an argument, takes a dictionary, which maps an agent ID to it's action.
+
+Note, that MARLBEN environments do not support default `Env.render()` method. If you want to visualize an environment, see the section "Rendering" below.
+
+## Observation description
+
+An observation for a single agent is a dictionary, that contains information about entities (`"Entity"` key) and about visible part of the map (`"Tile"` key). 
+
+For entities, there are a number of available continuous (`"Continuous"` key) and discrete (`"Discrete"` key) features. By default, there may be represented up to 100 agents with the current agent always going first.
+
+For tiles, there are also a number of available continuous (`"Continuous"` key) and discrete (`"Discrete"` key) features. For simplicity, a visible part of the map is flattened to a vector and have a dimensionality of `n_tiles X n_features`. Feel free to reshape it back if you need to.
+
+The most simple method to get specific information from an observation is to use `marlben.scripting.Observation` class, which allows you to get a required information from observation dictionary using `Observation.attribute` method and fields of `marlben.io.stimulus.Serialized.Entity` and `marlben.io.stimulus.Serialized.Tile` classes.
+
+## Action description
+Depending on the environment type, there may be a different actions subsets available. Please, refer to the list of environments for more information.
+
+In MARLBEN, each agent's action is represented as a dictionary. In this dictionary, agent may declare multiple types of actions:
+
+* `marlben.io.action.Move` - action that allows an agent to move within the map. Enabled for all environments by default.
+* `marlben.io.action.Attack` - allows to attack another entity with specified attack type. Requires `Combat` system to be enabled. 
+* `marlben.io.action.Build` - allows to build an unpassable rock at the previous position. Requires `Building` system to be enabled.
+* `marlben.io.action.Plant` - allows to plant a Food resource by spending Water resource. Requires `Planting` system to be enabled.
+* `marlben.io.action.Share` - allows to share a given amount of specified resource with another entity. Requires `Sharing` system to be enabled.
+
+Note, that agent not necessary need to perform all types of available actions at each turn, so some of this action may epsent in the action dictionary. For each of desired action types, agent must specify a dictionary of this action type parameters. For example, `Move` action requires a `Direction` to be specified.
+
+An example action dictionary for a single agent:
+```
+{
+    Move: {
+        Direction: North
+    },
+    Attack: {
+        Style: Range,
+        Target: 1
+    }
+}
+```
 
 # Rendering an environment
 
