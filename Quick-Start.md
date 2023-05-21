@@ -34,7 +34,7 @@ A simple example:
 import gym
 import marlben
 
-env = gym.make("MARLBEN-BossFight")
+env = gym.make("MARLBEN-BossFight-v1")
 ```
 
 Alternatively, you may create an environment instance by directly calling a constructor method of corresponding class. This way, you will be able to create an environment with a customized configuration. Use this method if you want to simplify a task or make it harder to solve.
@@ -93,5 +93,6 @@ An example action dictionary for a single agent:
 ```
 
 # Rendering an environment
-
+`Coming soon`
 # Comparing to heuristic baselines
+`Coming soon`
