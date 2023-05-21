@@ -20,9 +20,8 @@
 4. [Optional] Install [RLLib](https://docs.ray.io/en/latest/rllib/index.html) and/or [PettingZoo](https://pettingzoo.farama.org/) if you would like to use integrations with them. 
 
 # Available Integrations
-## PettingZoo
-
 ## RLLib
+`RLLib` integration example can be seen in `train.py`
 
 # Launching an environment
 ## Common information
