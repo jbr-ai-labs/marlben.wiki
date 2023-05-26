@@ -93,5 +93,12 @@ An example action dictionary for a single agent:
 
 # Rendering an environment
 `Coming soon`
+
 # Comparing to heuristic baselines
-`Coming soon`
+For most of the provided environment we implemented heuristic baselines. Such heuristics baselines may be used to measure an efficiency of your own agents.
+
+For the `Boss Fight` and `Raid` environments it's highly recommended to use `BossFightTankAgent`, `BossRaidFighterAgent` and `BossRaidHealerAgent` as a scripted baselines. Definition of this scripted agents can be found [here](https://github.com/jbr-ai-labs/marlben/blob/main/scripted/environments/bossfight.py), the example of usage can be found [here](https://github.com/jbr-ai-labs/marlben/blob/main/tests/behavior/test_bossraid.py).
+
+For the `Gathering`, `Exploring`, `Spying` and `Colors` environments it's highly recommended to use `ObscuredAndExclusiveGatheringAgent`, which is defined [here](https://github.com/jbr-ai-labs/marlben/blob/main/scripted/environments/gathering.py). Example of it's usage can be found [here](https://github.com/jbr-ai-labs/marlben/blob/main/tests/behavior/test_exploring.py).
+
+You also can use basic NMMO scripted [agents](https://github.com/jbr-ai-labs/marlben/blob/main/scripted/baselines.py). However, this agents may provide you with less solid baseline solutions for the environments listed above because of theirs general purpose policies. 
