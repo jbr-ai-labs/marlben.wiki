@@ -35,8 +35,6 @@ To add custom generation, `MAP_GENERATOR` should be overriden in the base config
             os.makedirs(path, exist_ok=True)
             path = osp.join(path, "map.npy")
             np.save(path, map_template)
-
-    return SingleMapGenerator
 ```
 # Creating heuristic baselines
 Examples of the scripted agents are located in [marlben/scripted/environments](https://github.com/jbr-ai-labs/marlben/tree/main/scripted/environments)
