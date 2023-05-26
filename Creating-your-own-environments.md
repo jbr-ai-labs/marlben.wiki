@@ -39,6 +39,8 @@ To add custom generation, `MAP_GENERATOR` should be overriden in the base config
 # Creating heuristic baselines
 Examples of the scripted agents are located in [marlben/scripted/environments](https://github.com/jbr-ai-labs/marlben/tree/main/scripted/environments)
 
+Note that scripted agent do not require passing it's actions to the `env.step()` method. Actions for scripted agents are sampled by environment. 
+
 Example of a simple gathering agent:
 ```python
 class GatheringAgent(Scripted):
