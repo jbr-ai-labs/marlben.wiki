@@ -18,4 +18,5 @@
 * ## [Custom map generation](https://github.com/jbr-ai-labs/marlben/wiki/Creating-your-own-environments#custom-map-generation)
 * ## [Creating heuristic baselines](https://github.com/jbr-ai-labs/marlben/wiki/Creating-your-own-environments#creating-heuristic-baselines)
 
+# [Документация на русском](https://github.com/jbr-ai-labs/marlben/wiki/Установка)
 # [FAQ](https://github.com/jbr-ai-labs/marlben/wiki/FAQ)
