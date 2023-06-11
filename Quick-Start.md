@@ -16,18 +16,21 @@ List of dependency versions can be found here: https://github.com/jbr-ai-labs/ma
 ## Automatic installation from GitHub via Pip
 1. [Optional] If you using conda or another python environment manager, you may create a separate environment first.
 2. Run `pip install marlben==1.0.1` in your Terminal. Wait for installation to complete.
-3. [Optional] Install [RLLib](https://docs.ray.io/en/latest/rllib/index.html)if you would like to use integrations with them: `pip install marlben[rllib]==1.0.1`
+3. [Optional] Install [RLLib](https://docs.ray.io/en/latest/rllib/index.html) integration: `pip install marlben[rllib]==1.0.1`
 
 ## Automatic installation via setup script
 1. [Optional] If you using conda or another python environment manager, you may create a separate environment first.
-2. Run `python3 setup.py` in your Terminal. Wait for installation to complete.
-3. [Optional] Install [RLLib](https://docs.ray.io/en/latest/rllib/index.html)if you would like to use integrations with them: `pip install marlben[rllib]==1.0.1`
+1. Clone the repository: `git clone https://github.com/jbr-ai-labs/marlben`
+2. Run `pip install setup.py` in your Terminal from the root folder of the package. Wait for installation to complete.
 
 ## Manual installation via Pip
 1. [Optional] If you using conda or another python environment manager, you may create a separate environment first.
 2. Run `pip install -r requirements.txt` in your Terminal. Wait for installation to complete.
 3. Run `pip install --no-index --find-links=./` in your Terminal. Wait for installation to complete.
-3. [Optional] Install [RLLib](https://docs.ray.io/en/latest/rllib/index.html)if you would like to use integrations with them: `pip install marlben[rllib]==1.0.1`
+
+## Manual installation via Conda
+1. [Optional] If you using conda or another python environment manager, you may create a separate environment first.
+2. Run `conda env update --file environment.yml --name base` in your Terminal. Wait for installation to complete.
 
 # Available Integrations
 ## RLLib
