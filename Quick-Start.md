@@ -2,7 +2,15 @@
 
 # Installation
 ## Requirements
-Python3.9 or higher is required
+
+### OS requirements
+Library was tested on the following OS versions:
+- Windows 11 
+- Ubuntu 22.04
+- macOS 12 Monterey
+
+`Python3.9` or higher is required
+
 List of dependency versions can be found here: https://github.com/jbr-ai-labs/marlben/blob/main/requirements.txt
 
 ## Automatic installation from GitHub via Pip
