@@ -2,6 +2,8 @@
 
 # Installation
 ## Requirements
+Python3.9 or higher is required
+List of dependency versions can be found here: https://github.com/jbr-ai-labs/marlben/blob/main/requirements.txt
 
 ## Automatic installation from GitHub via Pip
 1. [Optional] If you using conda or another python environment manager, you may create a separate environment first.
