@@ -115,9 +115,6 @@ An example action dictionary for a single agent:
 }
 ```
 
-# Rendering an environment
-`Coming soon`
-
 # Comparing to heuristic baselines
 For most of the provided environment we implemented heuristic baselines. Such heuristics baselines may be used to measure an efficiency of your own agents.
 
