@@ -9,6 +9,12 @@ Library was tested on the following OS versions:
 - Ubuntu 22.04
 - macOS 12 Monterey
 
+Minimal working hardware parameters:
+- CPU: Intel(R) Core(TM) i7-9750H CPU @ 2.60GHz
+- 16GB RAM
+- NVidia RTX 2060
+
+
 `Python3.9` or higher is required
 
 List of dependency versions can be found here: https://github.com/jbr-ai-labs/marlben/blob/main/requirements.txt
