@@ -1,6 +1,8 @@
 # Getting Started
 
 ## Installation
+This section contains installation methods
+
 ### Requirements
 
 #### OS requirements
