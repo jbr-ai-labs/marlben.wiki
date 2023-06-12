@@ -1,9 +1,9 @@
 # Getting Started
 
-# Installation
-## Requirements
+## Installation
+### Requirements
 
-### OS requirements
+#### OS requirements
 Library was tested on the following OS versions:
 - Windows 11 
 - Ubuntu 22.04
@@ -19,36 +19,36 @@ Minimal working hardware parameters:
 
 List of dependency versions can be found here: https://github.com/jbr-ai-labs/marlben/blob/main/requirements.txt
 
-## Automatic installation from GitHub via Pip
+### Automatic installation from GitHub via Pip
 1. [Optional] If you using conda or another python environment manager, you may create a separate environment first.
 2. Run `pip install marlben==1.0.1` in your Terminal. Wait for installation to complete.
 3. [Optional] Install [RLLib](https://docs.ray.io/en/latest/rllib/index.html) integration: `pip install marlben[rllib]==1.0.1`
 
-## Automatic installation via setup script
+### Automatic installation via setup script
 1. [Optional] If you using conda or another python environment manager, you may create a separate environment first.
 1. Clone the repository: `git clone https://github.com/jbr-ai-labs/marlben`
 1. Move to the root folder of the package: `cd marlben`
 2. Run `pip install setup.py` in your Terminal from the root folder of the package. Wait for installation to complete.
 
-## Manual installation via Pip
+### Manual installation via Pip
 1. [Optional] If you using conda or another python environment manager, you may create a separate environment first.
 1. Clone the repository: `git clone https://github.com/jbr-ai-labs/marlben`
 1. Move to the root folder of the package: `cd marlben`
 2. Run `pip install -r requirements.txt` in your Terminal. Wait for installation to complete.
 3. Run `pip install --no-index --find-links=./` in your Terminal. Wait for installation to complete.
 
-## Manual installation via Conda
+### Manual installation via Conda
 1. [Optional] If you using conda or another python environment manager, you may create a separate environment first.
 1. Clone the repository: `git clone https://github.com/jbr-ai-labs/marlben`
 1. Move to the root folder of the package: `cd marlben`
 2. Run `conda env update --file environment.yml --name base` in your Terminal. Wait for installation to complete.
 
-# Available Integrations
-## RLLib
+## Available Integrations
+### RLLib
 `RLLib` integration example can be seen in `train.py`
 
-# Launching an environment
-## Common information
+## Launching an environment
+### Common information
 All environments are compatible with OpenAI Gym interface. Hence, you may create an environment instance using `gym.make()` method. This is a simple method to get started with MARLBEN, as it is not require you to specify any additional parameters for the environment.
 
 
@@ -79,7 +79,7 @@ A basic API of all environments implements an OpenAI Gym environment API:
 
 Note, that MARLBEN environments do not support default `Env.render()` method. If you want to visualize an environment, see the section "Rendering" below.
 
-## Observation description
+### Observation description
 
 An observation for a single agent is a dictionary, that contains information about entities (`"Entity"` key) and about visible part of the map (`"Tile"` key). 
 
@@ -115,7 +115,7 @@ An example action dictionary for a single agent:
 }
 ```
 
-# Comparing to heuristic baselines
+## Comparing to heuristic baselines
 For most of the provided environment we implemented heuristic baselines. Such heuristics baselines may be used to measure an efficiency of your own agents.
 
 For the `Boss Fight` and `Raid` environments it's highly recommended to use `BossFightTankAgent`, `BossRaidFighterAgent` and `BossRaidHealerAgent` as a scripted baselines. Definition of this scripted agents can be found [here](https://github.com/jbr-ai-labs/marlben/blob/main/scripted/environments/bossfight.py), the example of usage can be found [here](https://github.com/jbr-ai-labs/marlben/blob/main/tests/behavior/test_bossraid.py).
