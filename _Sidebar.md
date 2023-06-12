@@ -3,7 +3,7 @@
 # [Quick Start](https://github.com/jbr-ai-labs/marlben/wiki/Quick-Start)
 * ## [Installation](https://github.com/jbr-ai-labs/marlben/wiki/Quick-Start#requirements)
 * ## [Available integrations](https://github.com/jbr-ai-labs/marlben/wiki/Quick-Start#rllib)
-* ## [Launching an environment](https://github.com/jbr-ai-labs/marlben/wiki/Quick-Start#launching-an-environment)
+* ## [Launching an environment](https://github.com/jbr-ai-labs/marlben/wiki/Quick-Start#rllib)
 * ## [Comparing to heuristic baselines](https://github.com/jbr-ai-labs/marlben/wiki/Quick-Start#comparing-to-heuristic-baselines)
 
 # [MARLBEN environments](https://github.com/jbr-ai-labs/marlben/wiki/MARLBEN-Environments)
