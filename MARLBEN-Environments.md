@@ -21,6 +21,7 @@ An additional complication for reinforcement learning algorithms in our environm
 * [Colors](https://github.com/jbr-ai-labs/marlben/wiki/Colors)
 * [Corridor](https://github.com/jbr-ai-labs/marlben/wiki/Corridor)
 * [Deathmatch](https://github.com/jbr-ai-labs/marlben/wiki/Deathmatch)
+* [Team Deathmatch](https://github.com/jbr-ai-labs/marlben/wiki/Team-Deathmatch)
 * [Exploring](https://github.com/jbr-ai-labs/marlben/wiki/Exploring)
 * [Gathering](https://github.com/jbr-ai-labs/marlben/wiki/Gathering)
 * [Planting](https://github.com/jbr-ai-labs/marlben/wiki/Planting)
