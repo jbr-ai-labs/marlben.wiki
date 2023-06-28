@@ -23,27 +23,22 @@ List of dependency versions can be found here: https://github.com/jbr-ai-labs/ma
 
 ### Automatic installation from GitHub via Pip
 1. [Optional] If you using conda or another python environment manager, you may create a separate environment first.
-2. Run `pip install marlben==1.0.1` in your Terminal. Wait for installation to complete.
-3. [Optional] Install [RLLib](https://docs.ray.io/en/latest/rllib/index.html) integration: `pip install marlben[rllib]==1.0.1`
-
-### Automatic installation via setup script
-1. [Optional] If you using conda or another python environment manager, you may create a separate environment first.
-1. Clone the repository: `git clone https://github.com/jbr-ai-labs/marlben`
-1. Move to the root folder of the package: `cd marlben`
-2. Run `pip install setup.py` in your Terminal from the root folder of the package. Wait for installation to complete.
+2. Run `pip install marlben` in your Terminal. Wait for installation to complete.
+3. [Optional] Install [RLLib](https://docs.ray.io/en/latest/rllib/index.html) integration: `pip install marlben[rllib]`
 
 ### Manual installation via Pip
 1. [Optional] If you using conda or another python environment manager, you may create a separate environment first.
 1. Clone the repository: `git clone https://github.com/jbr-ai-labs/marlben`
 1. Move to the root folder of the package: `cd marlben`
 2. Run `pip install -r requirements.txt` in your Terminal. Wait for installation to complete.
-3. Run `pip install --no-index --find-links=./` in your Terminal. Wait for installation to complete.
+3. Run `pip install .` in your Terminal. Wait for installation to complete.
 
-### Manual installation via Conda
+### Manual installation from sources via Conda
 1. [Optional] If you using conda or another python environment manager, you may create a separate environment first.
 1. Clone the repository: `git clone https://github.com/jbr-ai-labs/marlben`
 1. Move to the root folder of the package: `cd marlben`
-2. Run `conda env update --file environment.yml --name base` in your Terminal. Wait for installation to complete.
+2. Run `conda env update --file environment.yml --name <venv name>` in your Terminal. Wait for installation to complete.
+2. Run `pip install .` in your Terminal. Wait for installation to complete.
 
 ## Available Integrations
 ### RLLib
@@ -51,7 +46,7 @@ List of dependency versions can be found here: https://github.com/jbr-ai-labs/ma
 
 To run `train.py`, full installation is required:
 ```
-pip install marlben[rllib]==1.0.1
+pip install marlben[rllib]
 ```
 
 #### Troubleshooting
