@@ -38,7 +38,6 @@ List of dependency versions can be found here: https://github.com/jbr-ai-labs/ma
 1. Clone the repository: `git clone https://github.com/jbr-ai-labs/marlben`
 1. Move to the root folder of the package: `cd marlben`
 2. Run `conda env update --file environment.yml --name <venv name>` in your Terminal. Wait for installation to complete.
-2. Run `pip install .` in your Terminal. Wait for installation to complete.
 
 ## Available Integrations
 ### RLLib
