@@ -54,6 +54,14 @@ To run `train.py`, full installation is required:
 pip install marlben[rllib]==1.0.1
 ```
 
+#### Troubleshooting
+In case of the following error:
+```
+undefined symbol: cublasLtHSHMatmulAlgoInit, version libcublasLt.so.11
+```
+
+Run `pip3 uninstall nvidia_cublas_cu11`
+
 ### PettingZoo
 All environment classes inherit from the base [Env](https://github.com/jbr-ai-labs/marlben/blob/main/marlben/core/env.py) class, which implements `ParallelEnv` API from `PettingZoo`:
 - [observation_space](https://github.com/jbr-ai-labs/marlben/blob/main/marlben/core/env.py#L59)
@@ -68,7 +76,7 @@ All environments are compatible with OpenAI Gym interface. Hence, you may create
 
 A simple example:
 ```
-import gym
+import gymnasium as gym
 import marlben
 
 env = gym.make("MARLBEN-BossFight-v1")
@@ -88,10 +96,10 @@ For the full list of available environments, their descriptions and additional c
 ## Environment API
 A basic API of all environments implements an OpenAI Gym environment API:
 
-* `Env.reset()` - resets an environment to the initial state. Returns a dictionary, which maps an agent ID to it's observation, а reward and a done flag for each agent.
-* `Env.step(action)` - as an argument, takes a dictionary, which maps an agent ID to it's action.
+* `env.reset()` - resets an environment to the initial state. Returns a dictionary, which maps an agent ID to it's observation, а reward and a done flag for each agent.
+* `env.step(action)` - as an argument, takes a dictionary, which maps an agent ID to it's action.
 
-Note, that MARLBEN environments do not support default `Env.render()` method. If you want to visualize an environment, see the section "Rendering" below.
+Note, that MARLBEN environments do not support default `env.render()` method. If you want to visualize an environment, see the section "Rendering" below.
 
 ### Observation description
 
@@ -118,15 +126,17 @@ Note, that agent not necessary need to perform all types of available actions at
 
 An example action dictionary for a single agent:
 ```
-{
-    Move: {
-        Direction: North
-    },
-    Attack: {
-        Style: Range,
-        Target: 1
+from marlben.io import action
+
+env.step(
+    {
+        <agent_id>:
+            {
+                action.Move: {action.Direction: action.North.index},
+                action.Attack: {action.Style: action.Range.index, action.Target: 1}
+            }
     }
-}
+)
 ```
 <a name="baselines"></a>
 ## Comparing to heuristic baselines
