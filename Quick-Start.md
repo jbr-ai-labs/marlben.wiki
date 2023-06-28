@@ -49,6 +49,11 @@ List of dependency versions can be found here: https://github.com/jbr-ai-labs/ma
 ### RLLib
 `RLLib` integration example can be seen in `train.py`
 
+To run `train.py`, full installation is required:
+```
+pip install marlben[rllib]==1.0.1
+```
+
 ### PettingZoo
 All environment classes inherit from the base [Env](https://github.com/jbr-ai-labs/marlben/blob/main/marlben/core/env.py) class, which implements `ParallelEnv` API from `PettingZoo`:
 - [observation_space](https://github.com/jbr-ai-labs/marlben/blob/main/marlben/core/env.py#L59)
