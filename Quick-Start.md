@@ -49,6 +49,13 @@ List of dependency versions can be found here: https://github.com/jbr-ai-labs/ma
 ### RLLib
 `RLLib` integration example can be seen in `train.py`
 
+### PettingZoo
+All environment classes inherit from the base [Env](https://github.com/jbr-ai-labs/marlben/blob/main/marlben/core/env.py) class, which implements `ParallelEnv` API from `PettingZoo`:
+- [observation_space](https://github.com/jbr-ai-labs/marlben/blob/main/marlben/core/env.py#L59)
+- [action_space](https://github.com/jbr-ai-labs/marlben/blob/main/marlben/core/env.py#L99)
+- [reset](https://github.com/jbr-ai-labs/marlben/blob/main/marlben/core/env.py#L125)
+- [step](https://github.com/jbr-ai-labs/marlben/blob/main/marlben/core/env.py#L172)
+
 ## Launching an environment
 ### Common information
 All environments are compatible with OpenAI Gym interface. Hence, you may create an environment instance using `gym.make()` method. This is a simple method to get started with MARLBEN, as it is not require you to specify any additional parameters for the environment.
