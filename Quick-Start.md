@@ -33,12 +33,6 @@ List of dependency versions can be found here: https://github.com/jbr-ai-labs/ma
 2. Run `pip install -r requirements.txt` in your Terminal. Wait for installation to complete.
 3. Run `pip install .` in your Terminal. Wait for installation to complete.
 
-### Manual installation from sources via Conda
-1. [Optional] If you using conda or another python environment manager, you may create a separate environment first.
-1. Clone the repository: `git clone https://github.com/jbr-ai-labs/marlben`
-1. Move to the root folder of the package: `cd marlben`
-2. Run `conda env update --file environment.yml --name <venv name>` in your Terminal. Wait for installation to complete.
-
 ## Available Integrations
 ### RLLib
 `RLLib` integration example can be seen in `train.py`
