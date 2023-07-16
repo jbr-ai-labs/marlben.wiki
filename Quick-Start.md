@@ -21,7 +21,7 @@ Minimal working hardware parameters:
 List of dependency versions can be found here: https://github.com/jbr-ai-labs/marlben/blob/main/requirements.txt
 
 ### GPU usage
-To use GPU accelerations during training, simply specify number of GPUs available in the config:
+To use GPU accelerators during training, simply specify number of GPUs available in the config:
 ```
 EnvConfig = get_config("Corridor")
 EnvConfig.NUM_GPUS = 1
