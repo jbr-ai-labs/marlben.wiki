@@ -13,13 +13,23 @@ Library was tested on the following OS versions:
 
 Minimal working hardware parameters:
 - CPU: Intel(R) Core(TM) i7-9750H CPU @ 2.60GHz
-- 16GB RAM
-- NVidia RTX 2060
+- 8GB RAM
 
 
 `Python3.9` or higher is required
 
 List of dependency versions can be found here: https://github.com/jbr-ai-labs/marlben/blob/main/requirements.txt
+
+### GPU usage
+To use GPU accelerations during training, simply specify number of GPUs available in the config:
+```
+EnvConfig = get_config("Corridor")
+EnvConfig.NUM_GPUS = 1
+run_tune_experiment(EnvConfig(), 'Corridor', rllib_wrapper.PPOCustom)
+```
+
+Minimal working hardware parameters:
+- NVidia RTX 2060
 
 ### Automatic installation via Pip
 1. [Optional] If you using conda or another python environment manager, you may create a separate environment first.
