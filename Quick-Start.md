@@ -21,7 +21,7 @@ Minimal working hardware parameters:
 
 List of dependency versions can be found here: https://github.com/jbr-ai-labs/marlben/blob/main/requirements.txt
 
-### Automatic installation from GitHub via Pip
+### Automatic installation via Pip
 1. [Optional] If you using conda or another python environment manager, you may create a separate environment first.
 2. Run `pip install marlben` in your Terminal. Wait for installation to complete.
 3. [Optional] Install [RLLib](https://docs.ray.io/en/latest/rllib/index.html) integration: `pip install marlben[rllib]`
