@@ -57,6 +57,12 @@ All environment classes inherit from the base [Env](https://github.com/jbr-ai-la
 - [reset](https://github.com/jbr-ai-labs/marlben/blob/main/marlben/core/env.py#L125)
 - [step](https://github.com/jbr-ai-labs/marlben/blob/main/marlben/core/env.py#L172)
 
+### WandB
+
+To use `wandb` integration for logging agents performance, create `wandb_api_key` file in the project root folder with wandb token.
+- wandb token can be found here -- https://wandb.ai/authorize
+  - You will need to create wandb account to use it -- https://docs.wandb.ai/quickstart
+
 ## Launching an environment
 ### Common information
 All environments are compatible with OpenAI Gym interface. Hence, you may create an environment instance using `gym.make()` method. This is a simple method to get started with MARLBEN, as it is not require you to specify any additional parameters for the environment.
